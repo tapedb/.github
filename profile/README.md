@@ -168,6 +168,16 @@ Browse and edit rows, run model queries, import and export CSV or JSON, inspect 
 
 [Explore Studio](https://tapedb.dev/docs/studio/) for the full guide and screenshots.
 
+## Extensions
+
+A package can add to a TapeDB app in the schema, the Worker and the CLI at once. The first is a content management system: content types in code, drafts, releases, scheduled publishing, co-editing, a studio you can brand and extend, and a cached delivery path.
+
+```bash
+npx tapedb-cli@latest add @tapedb/cms
+```
+
+[How extensions work](https://tapedb.dev/docs/extensions/)
+
 ## Documentation
 
 | Guide | What you'll find |
@@ -183,5 +193,6 @@ Browse and edit rows, run model queries, import and export CSV or JSON, inspect 
 | [Migrations](https://tapedb.dev/docs/migrations/) | Review and apply schema changes |
 | [Privacy](https://tapedb.dev/docs/privacy/) | Retention and personal data |
 | [Export & erasure](https://tapedb.dev/docs/export/) | Export and erase workspace data |
+| [Extensions](https://tapedb.dev/docs/extensions/) | Packages that add models, routes and commands |
 | [API reference](https://tapedb.dev/docs/api/) | Package exports and types |
 | [Limits](https://tapedb.dev/docs/limits/) | Supported limits |
